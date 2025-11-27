@@ -1,0 +1,2 @@
+Welcome to the Aus-Project-Loader wiki!
+This is where info on ports , projects , and info will be! This means that the ‘README.MD’ will not be constantly expanded as much as this section. To get started, look at the other tabs that show the other pages!
